@@ -1,0 +1,104 @@
+body {
+    font-family: 'Poppins', sans-serif;
+}
+.hero-section {
+      position: relative;
+      width: 100%;
+      height: 500px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      
+    }
+    .hero-overlay {
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0, 86, 157, 0.42);
+      z-index: 1;
+    }
+    .hero-text {
+      z-index: 2;
+      color: #fff;
+      font-weight: bold;
+      text-align: center;
+      font-size: 2.7rem;
+      font-family: 'Montserrat', Arial, sans-serif;
+      width: 100%;
+      line-height: 1.15;
+    }
+    @media (max-width: 767.98px) {
+      .hero-section {
+        height: 160px;
+      }
+      .hero-text {
+        font-size: 1.2rem;
+        padding: 0 10px;
+      }
+    }
+
+.card-project {
+      border-radius: 14px;
+      border: 1.5px solid #eaeaea;
+      box-shadow: 0 3px 16px 0 #e0e0e022;
+      margin-bottom: 32px;
+    }
+    .card-img-left {
+      border-top-left-radius: 12px;
+      border-bottom-left-radius: 12px;
+      object-fit: cover;
+      height: 400px;
+      width: 100%;
+    }
+    .card-img-right {
+      border-top-right-radius: 8px;
+      border-bottom-right-radius: 8px;
+      object-fit: cover;
+      height: 400px;
+      width: 100%;
+    }
+    .feature-icons {
+      font-size: 1.1rem;
+      color: #555;
+      margin-right: 8px;
+    }
+    .badge-launch {
+      font-size: 0.95rem;
+      padding: 5px 16px;
+      background: #eafaea;
+      color: #229962;
+      border-radius: 16px;
+      border: none;
+      margin-left: 0.5rem;
+    }
+    .badge-soon {
+      font-size: 0.95rem;
+      padding: 5px 16px;
+      background: #fffbea;
+      color: #ad9412;
+      border-radius: 16px;
+      border: none;
+      margin-left: 0.5rem;
+    }
+    .card-body {
+      padding-bottom: 0.6rem;
+    }
+    .project-title {
+      font-size: 1rem;
+      font-weight: bold;
+      margin-bottom: 3px;
+    }
+    .project-attr {
+      font-size: 0.92rem;
+      color: #444;
+      margin-right: 14px;
+    }
+    .project-area {
+      font-size: 0.92rem;
+      color: #666;
+    }
+    @media (max-width: 767.98px) {
+      .card-img-left, .card-img-right { height: 180px; }
+    }
+    @media (max-width: 575.98px) {
+      .card-img-left, .card-img-right { height: 120px; }
+    }    

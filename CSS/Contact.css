@@ -1,0 +1,94 @@
+body {
+    font-family: 'Poppins', sans-serif;
+}
+.contact-hero {
+      position: relative;
+      width: 100%;
+      min-height: 400px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      
+    }
+    .contact-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(26, 85, 172, 0.21);
+      z-index: 1;
+    }
+    .contact-title {
+      position: relative;
+      z-index: 2;
+      color: #fff;
+      text-align: center;
+      font-size: 2.6rem;
+      font-weight: bold;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      margin-bottom: 0.15em;
+    }
+    .contact-subtitle {
+      position: relative;
+      z-index: 2;
+      color: #fff;
+      font-size: 1.08rem;
+      font-weight: 500;
+      text-align: center;
+    }
+    .contact-card {
+      background: #fff;
+      border-radius: 11px;
+      box-shadow: 0 4px 24px #eef2f84b;
+      border: 1.1px solid #e8e7f0;
+      margin-top: 20px;
+      margin-bottom: 32px;
+      padding: 28px 14px 22px 18px;
+    }
+    .contact-form label {
+      font-weight: 500;
+      font-size: 1rem;
+    }
+    .form-control {
+      border-radius: 4px;
+      background: #f8f8fa;
+      border: 1.09px solid #dbdbe2;
+      margin-bottom: 12px;
+      font-size: 1rem;
+    }
+    .submit-btn {
+      background: #2047b7;
+      color: #fff;
+      border-radius: 6px;
+      padding: 5px 38px;
+      font-weight: 500;
+      font-size: 1.02rem;
+    }
+    .submit-btn:hover { background: #0a2668; }
+    .info-section {
+      background: #fff;
+      border-radius: 11px;
+      box-shadow: 0 4px 24px #eef2f84b;
+      border: 1.1px solid #e8e7f0;
+      padding: 22px 22px 20px 24px;
+      margin: 20px 0;
+    }
+    .contact-info .fa-solid, .contact-info .fa-regular, .contact-info .fa-brands {
+      color: #0a266e;
+      margin-right: .4em;
+    }
+    .contact-info li { margin-bottom: 10px;}
+    .contact-social a {
+      margin: 0 6px;
+      color: #1750cc;
+      font-size: 1.28em;
+      transition: color .2s;
+    }
+    .contact-social a:hover { color:#b9003a;}
+    @media (max-width: 991.98px) {
+      .contact-title { font-size: 1.5rem;}
+      .contact-card, .info-section {padding: 16px 6px 12px 6px;}
+    }
+    @media (max-width: 767.98px) {
+      .contact-title { font-size: 1rem;}
+      .contact-card, .info-section {padding: 13px 1px 8px 1px;}
+      .form-control { font-size: .96rem;}
+    }

@@ -1,0 +1,121 @@
+body {
+    font-family: 'Poppins', sans-serif;
+}
+.hero-bg {
+      position: relative;
+      height:600px;
+      min-height: 270px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(28,108,194,0.28);
+      z-index: 1;
+    }
+    .hero-title {
+      position: relative;
+      color: #fff;
+      z-index: 2;
+      text-align: center;
+      width: 100%;
+      font-weight: 700;
+      font-size: 2.1rem;
+      padding-right: 2.5vw;
+      line-height: 1.13;
+      letter-spacing: 0.02em;
+    }
+    @media (max-width: 767.98px) {
+      .hero-bg { min-height: 130px; }
+      .hero-title { font-size: 1rem; padding-right: 6vw; }
+    }
+    .section-box {
+      background: #fff;
+      box-shadow: none;
+      border-radius: 0px;
+    }
+    .section-title {
+      font-weight: bold;
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+      margin-top: 18px;
+      text-align: left;
+    }
+    .section-desc {
+      font-size: 0.97rem;
+      color: #222;
+      text-align: left;
+      max-width: 900px;
+      margin-bottom: 16px;
+    }
+    .mission-img {
+      display: block;
+      margin: 0 auto 18px auto;
+      max-width: 330px;
+      width: 100%;
+      border-radius: 8px;
+      box-shadow: 0 4px 24px #e3e5e6a7;
+    }
+    @media (max-width: 575.98px) {
+      .section-title { font-size: 1.02rem; }
+      .mission-img { max-width: 95vw; }
+    }
+
+
+
+    .section-title {
+      font-weight: bold;
+      font-size: 1.15rem;
+      margin-bottom: 5px;
+    }
+    .divider {
+      border-top: 1.2px solid #e2e2e5;
+      margin: 10px 0 20px 0;
+    }
+    .portfolio-bar {
+      background: #212532;
+      padding: 26px 0 22px 0;
+      border-radius: 6px;
+      margin: 32px 0 15px 0;
+    }
+    .portfolio-img {
+      height: 150px;
+      width: 150%;
+      max-width: 130px;
+      object-fit: cover;
+      border-radius: 3px;
+      margin-bottom: 8px;
+    }
+    .portfolio-label {
+      color: #fff;
+      font-weight: 600;
+      font-size: 1.11rem;
+      letter-spacing: 0.01em;
+      text-align: center;
+      margin-bottom: 0;
+    }
+    .metrics-bar {
+      background: #2d3573;
+      color: #fff;
+      font-weight: 600;
+      font-size: 1.10rem;
+      padding: 16px 7px;
+      border-radius: 2px;
+      margin-top: 10px;
+    }
+    .metrics-bar span {
+      display: inline-block;
+      margin: 0 20px;
+      font-size: 1.09rem;
+    }
+    @media (max-width: 767.98px) {
+      .portfolio-bar { padding: 14px 0 7px 0; }
+      .metrics-bar span { margin: 0 8px; font-size: 0.97rem;}
+      .portfolio-img { height: 50px; max-width: 70px;}
+    }
+    @media (max-width:575.98px) {
+      .metrics-bar { padding: 10px 1px;}
+      .metrics-bar span { margin: 0 5px; font-size: 0.87rem;}
+    }    

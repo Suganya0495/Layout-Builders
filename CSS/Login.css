@@ -1,0 +1,62 @@
+body {
+    font-family: 'Poppins', sans-serif;
+}
+.register-page {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .register-img {
+      width: 98%;
+      max-width: 360px;
+      border-radius: 16px;
+      margin: 2vw auto 2vw auto;
+      display: block;
+    }
+    .signup-card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 24px #e3eaff24;
+      padding: 32px 18px 32px 18px;
+      max-width: 370px;
+      margin: 0 auto;
+    }
+    .signup-title {
+      text-align: center;
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 1.6rem;
+      margin-top: 0.7rem;
+    }
+    .form-label {
+      font-weight: 600;
+      font-size: 1rem;
+    }
+    .form-control {
+      background: #f8f9fa;
+      border: 1px solid #dbdbe2;
+      margin-bottom: 12px;
+    }
+    .form-check-label {
+      font-size: 0.89rem;
+    }
+    .register-btn {
+      background: #2343b7;
+      color: #fff;
+      width: 100%;
+      font-weight: 500;
+      margin-top: 10px;
+      border-radius: 7px;
+    }
+    .register-btn:hover { background: #0a265f; }
+    @media (max-width: 767.98px) {
+      .register-page { flex-direction: column; }
+      .register-img { max-width: 95vw; }
+      .signup-card { padding: 20px 7px 20px 7px;}
+    }
+    @media (min-width: 768px) {
+      .register-page { flex-direction: row; }
+      .register-img { margin-right: 1vw;}
+      .signup-card { margin-left: 3vw;}
+    }
